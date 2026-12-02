@@ -30,9 +30,10 @@ export function SiteFooter({ base }: SiteFooterProps) {
             <div className="grid">
               <div className="span-2 stack-4">
                 <a className="nav__logo" href={base === '' ? '#top' : '/'}>
-                  <img src="/assets/img/logo-128.png" alt="" width={32} height={32} loading="lazy" />
+                  <img src="/assets/img/logo-kpintelligent-128.png" alt="" width={32} height={32} loading="lazy" />
                   KPIntelligent
                 </a>
+                <p className="footer__claim">Convertimos sus datos en decisiones.</p>
               </div>
               {[...solutionGroups, aiFooterGroup].map((group) => (
                 <div className="span-2 footer__col" key={group.title}>
@@ -49,7 +50,7 @@ export function SiteFooter({ base }: SiteFooterProps) {
             </div>
             <div className="footer__legal">
               <span>
-                &copy; 2026 KPIntelligent. Los nombres y logotipos de productos son marcas de sus
+                &copy; 2026 KpIntelligent Business, S.L. Los nombres y logotipos de productos son marcas de sus
                 propietarios.
               </span>
               <div className="socials" />

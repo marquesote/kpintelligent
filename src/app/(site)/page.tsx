@@ -2,7 +2,7 @@ import type { CSSProperties } from 'react'
 import { SiteNav } from '@/features/site/components/site-nav'
 import { SiteFooter } from '@/features/site/components/site-footer'
 import { Arrow } from '@/features/site/components/arrow'
-import { HoloHero } from '@/features/site/components/live/holo-hero'
+import { Hero } from '@/features/site/components/live/hero'
 import { AiServicesSection, AutomationSection } from '@/features/site/components/live/ai-sections'
 import { CaseScreen, LiveDashboard, PipelineBand } from '@/features/site/components/live/screens'
 import { AssistantChat } from '@/features/site/components/live/assistant-chat'
@@ -47,7 +47,7 @@ export default function HomePage() {
       <SiteNav base="" />
 
       <main id="top">
-        <HoloHero />
+        <Hero />
 
         <AiServicesSection />
 
@@ -113,7 +113,7 @@ export default function HomePage() {
               />
             </div>
 
-            <div className="panel span-6 start-7 ground-inverse lv-dgpanel" data-icon-base="/assets/icons">
+            <div className="panel span-6 start-7 lv-dgpanel" data-icon-base="/assets/icons">
               <div className="dg" data-diagram={JSON.stringify(sourcesDiagram)} />
             </div>
           </div>

@@ -148,9 +148,7 @@ export function AssistantChat({ variant }: { variant?: 'agent' | 'training' | 's
         <i />
         <i />
         <span>{set ? set.title : 'Asistente KPIntelligent · tus datos'}</span>
-        <b className="lv-pill">
-          <span className="lv-live" /> IA
-        </b>
+        <b className="lv-pill">Datos ficticios</b>
       </div>
       <div className="lv-card__body lv-chat__body" aria-hidden="true">
         <p className="lv-msg lv-msg--q">

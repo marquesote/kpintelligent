@@ -1,5 +1,11 @@
 import type { Metadata, Viewport } from 'next'
+import { Hanken_Grotesk, Outfit } from 'next/font/google'
 import { KitScripts } from '@/features/site/components/kit-scripts'
+
+/* the brand's two faces, served from this site (no request to a font service from the visitor's browser):
+   Outfit for headlines and figures (Light 300; Medium 500 for subheads), Hanken Grotesk for text */
+const outfit = Outfit({ subsets: ['latin'], weight: ['300', '400', '500'], variable: '--font-outfit', display: 'swap' })
+const hanken = Hanken_Grotesk({ subsets: ['latin'], weight: ['400', '500', '600'], variable: '--font-hanken', display: 'swap' })
 
 const TITLE = 'KPIntelligent: consultora de datos, BI e IA en Madrid'
 const DESCRIPTION =
@@ -26,7 +32,7 @@ export const viewport: Viewport = {
   width: 'device-width',
   initialScale: 1,
   viewportFit: 'cover',
-  themeColor: '#f6f6f2',
+  themeColor: '#ffffff',
 }
 
 const ENTER_GUARD =
@@ -59,6 +65,7 @@ export default function SiteLayout({ children }: { children: React.ReactNode }) 
   return (
     <html
       lang="es"
+      className={`${outfit.variable} ${hanken.variable}`}
       data-type="service"
       data-radius="soft"
       data-buttons="solid"
@@ -66,12 +73,6 @@ export default function SiteLayout({ children }: { children: React.ReactNode }) 
       suppressHydrationWarning
     >
       <head>
-        <link rel="preconnect" href="https://fonts.googleapis.com" />
-        <link rel="preconnect" href="https://fonts.gstatic.com" crossOrigin="" />
-        <link
-          href="https://fonts.googleapis.com/css2?family=Newsreader:opsz,wght@6..72,400..700&family=Hanken+Grotesk:wght@400..600&display=swap"
-          rel="stylesheet"
-        />
         {KIT_STYLES.map((href) => (
           <link rel="stylesheet" href={`${href}?v=${ASSET_VERSION}`} key={href} />
         ))}

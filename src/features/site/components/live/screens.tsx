@@ -25,9 +25,7 @@ export function Screen({
         <i />
         <i />
         <span>{title}</span>
-        <b className="lv-pill">
-          <span className="lv-live" /> En vivo
-        </b>
+        <b className="lv-pill">Datos ficticios</b>
       </div>
       <div className="lv-card__body" aria-hidden="true">
         {children}

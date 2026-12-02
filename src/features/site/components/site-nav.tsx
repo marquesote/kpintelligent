@@ -59,7 +59,7 @@ export function SiteNav({ base }: SiteNavProps) {
           Saltar al contenido
         </a>
         <a className="nav__logo" href={base === '' ? '#top' : '/'}>
-          <img src="/assets/img/logo-128.png" alt="" width={32} height={32} />
+          <img src="/assets/img/logo-kpintelligent-128.png" alt="" width={32} height={32} />
           KPIntelligent
         </a>
         <nav className="nav__links" aria-label="Principal">
@@ -74,7 +74,7 @@ export function SiteNav({ base }: SiteNavProps) {
           ))}
         </nav>
         <div className="nav__actions">
-          <a className="btn btn--primary" href={`${base}#demo`}>
+          <a className="btn btn--secondary" href={`${base}#demo`}>
             {MAIN_ACTION}
           </a>
         </div>

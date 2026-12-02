@@ -1,20 +1,43 @@
-/* KPIntelligent: tokens as start.mjs brand printed them (the logo's blue as the one accent,
-   an off-white paper ground, a navy-black ink) and the page CSS the kit asks for. Linked last. */
+/* KPIntelligent V5: the brand manual's tokens (Manual de marca, «Color», «Letra», «Web y perfiles») and the
+   page CSS the kit asks for. Linked after the kit, before live.css.
+   Blanco and Niebla grounds, Azul Tinta ink, Azul Acción for the one main button and the links, Pizarra for
+   labels and notes. Headlines in Outfit Light, text in Hanken Grotesk. 8px corners, like the logo's tile. */
 :root {
-  --p-bg: #f6f6f2; --p-surface: #e9eae5; --p-ink: #101a2c; --p-muted: #5e6572;
-  --p-accent: #0b5fd0; --p-accent-ink: #f6f6f2; --p-action: #0b5fd0; --p-action-ink: #f6f6f2;
-  --p-inv-bg: #101a2c; --p-inv-surface: #1d2738; --p-inv-ink: #f6f6f2; --p-inv-muted: #959aa1;
-  --p-inv-accent: #f6f6f2; --p-inv-accent-ink: #101a2c; --p-inv-action: #f6f6f2; --p-inv-action-ink: #101a2c;
-  --font-display: "Newsreader", Georgia, serif;
-  --font-text: "Hanken Grotesk", system-ui, sans-serif;
-  --display-weight: 400;
+  --p-bg: #ffffff; --p-surface: #f5f6fa; --p-ink: #101a2c; --p-muted: #5a6078;
+  --p-accent: #0b5fd0; --p-accent-ink: #ffffff; --p-action: #0b5fd0; --p-action-ink: #ffffff;
+  --p-inv-bg: #101a2c; --p-inv-surface: #1b2538; --p-inv-ink: #f5f6fa; --p-inv-muted: #959aa1;
+  --p-inv-accent: #f5f6fa; --p-inv-accent-ink: #101a2c; --p-inv-action: #0b5fd0; --p-inv-action-ink: #ffffff;
+  --font-display: var(--font-outfit), "Outfit", "Century Gothic", Arial, sans-serif;
+  --font-text: var(--font-hanken), "Hanken Grotesk", "Segoe UI", Arial, sans-serif;
+  --display-weight: 300;
   --display-tracking: -0.018em;
   --display-tracking-xl: -0.025em;
   --ly-scale: 1.06;
+  --kpi-gradient: linear-gradient(90deg, #007edf 0%, #465dbc 34%, #ea4868 62%, #ff8a39 86%, #ffd632 100%);
 }
+/* the logo's tile: 8px corners on cards, panels, pictures and buttons */
+html[data-radius] { --r-sm: 8px; --r-md: 8px; --r-lg: 8px; --r-btn: 8px; }
 
-/* the client's own logo in the nav and the footer */
-.nav__logo > img { width: 32px; height: 32px; border-radius: 8px; flex: none; }
+/* subheads and the name beside the logo are Outfit Medium; labels are Hanken SemiBold capitals, +0.1em */
+h3, h4 { font-weight: 500; }
+.t-label { font-weight: 600; text-transform: uppercase; letter-spacing: .1em; font-size: 12px; color: var(--muted); }
+
+/* the header: the logo at 32px from the original file with the name at its right (Outfit Medium, capitals a
+   third of the tile, half a tile away), and under it the page's only gradient, a thin line */
+.nav { border-bottom: 0; }
+.nav::after { content: ""; position: absolute; left: 0; right: 0; bottom: 0; height: 3px; background: var(--kpi-gradient); }
+.nav__logo { gap: 16px; font: 500 15px/1 var(--font-display); letter-spacing: 0; color: var(--ink); }
+.nav__logo > img { width: 32px; height: 32px; flex: none; }
+.footer .nav__logo { color: #f5f6fa; }
+
+/* one main button in view: the header's is the quiet one (the hero, the form and the closing carry the main one) */
+.btn { box-shadow: none; }
+.nav__actions .btn--secondary { border-color: var(--p-action); color: var(--p-action); }
+.nav__actions .btn--secondary:hover { background: var(--p-surface); border-color: var(--p-action); }
+.link { color: var(--p-action); }
+
+/* the claim, once, in the footer */
+.footer__claim { margin-top: var(--s-3); font: 300 20px/1.2 var(--font-display); color: #f5f6fa; }
 
 /* a photograph with its own crop for a phone: the <picture> is the frame's .frame__img, its <img> fills it */
 picture.frame__img > img, .close__media > picture > img { display: block; width: 100%; height: 100%; max-width: none; object-fit: cover; object-position: var(--pos, 50% 50%); }
@@ -98,7 +121,10 @@ main > .section.legal { height: auto; min-height: 0; }
 .legal__body p + p, .legal__body ul + p, .legal__body p + ul { margin-top: var(--s-3); }
 .legal__body ul { padding-left: 1.2em; list-style: disc; display: grid; gap: var(--s-2); }
 .legal__date { margin-top: var(--s-3); color: var(--muted); font-size: var(--t-small); }
-.legal__draft { margin-top: var(--s-5); padding: var(--s-4); border-radius: var(--r-sm, 8px); background: #fff4d6; color: #5c4400; }
+.legal__draft { margin-top: var(--s-5); padding: var(--s-4); border-radius: var(--r-sm, 8px); background: #e8eaf2; color: #101a2c; }
 .form__note, .field__note { font-size: var(--t-small); font-weight: 400; color: var(--muted); }
 .field--check .field__note { grid-column: 2; }
 .form__note a, .field__note a, .legal__body a { color: var(--action); text-decoration: underline; }
+
+/* the footer's logo keeps its clear space (a quarter of its side and more) from the band above it */
+.footer .closing__links { margin-top: var(--s-7); }
