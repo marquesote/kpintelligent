@@ -7,7 +7,7 @@ export const LEGAL = {
   email: 'marques@kpintelligent.es',
   /** how long a request is kept when the person does not become a client (a proposal, to confirm) */
   conservacion: '12 meses desde el último contacto',
-  actualizado: '25 de noviembre de 2026',
+  actualizado: '2 de diciembre de 2026',
 }
 
 export const LEGAL_PENDIENTE = Object.values(LEGAL).some((value) => value.startsWith('[Pendiente'))
