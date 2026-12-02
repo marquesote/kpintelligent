@@ -88,10 +88,10 @@ export function Hero() {
               <span className="dot" /> Consultora de datos e IA en Madrid
             </p>
             <h1 id="hero-h">
-              El futuro de tu sector <span className="lv-h1-accent">lo lideras tú</span>
+              El futuro de su sector <span className="lv-h1-accent">lo lidera usted</span>
             </h1>
             <p className="lv-rotate-line">
-              Convertimos tus datos en{' '}
+              De sus datos salen{' '}
               <span className="lv-rotate" aria-hidden="true">
                 {heroWords.map((word, i) => (
                   <span key={word} style={v({ '--i': i })}>
@@ -102,7 +102,7 @@ export function Hero() {
               <span className="sr-only">{heroWords.join(', ')}</span>
             </p>
             <p className="hero__lead">
-              Unimos tu ERP, tu CRM y tus hojas de cálculo en una única fuente de verdad, y la IA trabaja sobre ella.
+              Unimos su ERP, su CRM y sus hojas de cálculo en una única fuente de verdad, y la IA trabaja sobre ella.
               Una cadena de más de 50 tiendas pasó de 3 días a 3 horas en sus informes.
             </p>
             <div className="btn-row">

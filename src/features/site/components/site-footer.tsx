@@ -14,8 +14,8 @@ export function SiteFooter({ base }: SiteFooterProps) {
           <div className="closing__cta close--photo lv-close">
             <div className="section-head--split">
               <div>
-                <h2 id="close-h">Una demo gratuita de BI e IA</h2>
-                <p className="t-lead">Consultora de datos, BI e inteligencia artificial en Madrid.</p>
+                <h2 id="close-h">Media hora para ver sus datos</h2>
+                <p className="t-lead">Consultora de datos e inteligencia artificial en Madrid. La reunión es gratuita.</p>
               </div>
               <a className="btn btn--primary" href={`${base}#demo`}>
                 {MAIN_ACTION}

@@ -267,7 +267,7 @@ function RagScreen() {
   }))
   return (
     <Screen
-      title="Asistente · respuestas con tus documentos"
+      title="Asistente · respuestas con sus documentos"
       label="Una pregunta busca en los documentos de la empresa: los fragmentos más cercanos se iluminan y la respuesta llega con sus fuentes citadas."
       className="lv-rag"
     >

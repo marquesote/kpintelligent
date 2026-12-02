@@ -37,7 +37,7 @@ export default function PrivacyPage() {
             <p>Solo los que usted escribe en los formularios de esta web:</p>
             <ul>
               <li>
-                <strong>Solicitud de demo:</strong> nombre, correo y lo que nos cuenta de su empresa y de sus datos.
+                <strong>Solicitud de reunión:</strong> nombre, correo y lo que nos cuenta de su empresa y de sus datos.
               </li>
               <li>
                 <strong>Petición del informe financiero de su empresa:</strong> nombre, cargo, CIF o nombre de la empresa y
@@ -53,7 +53,7 @@ export default function PrivacyPage() {
             <h2>3. Para qué los usamos y con qué base legal</h2>
             <ul>
               <li>
-                <strong>Contestar su solicitud de demo</strong> y preparar la reunión que nos pide: aplicación de medidas
+                <strong>Contestar su solicitud de reunión</strong> y preparar la reunión que nos pide: aplicación de medidas
                 precontractuales a petición suya (art. 6.1.b del Reglamento General de Protección de Datos).
               </li>
               <li>
@@ -88,8 +88,8 @@ export default function PrivacyPage() {
 
             <h2>6. Cookies</h2>
             <p>
-              Esta web no instala cookies ni usa herramientas de analítica o de publicidad. Para mostrar los tipos de letra, su
-              navegador los descarga de Google Fonts, que recibe la dirección IP de su conexión como en cualquier descarga.
+              Esta web no instala cookies ni usa herramientas de analítica o de publicidad. Los tipos de letra se sirven desde
+              esta misma web: su navegador no los descarga de ningún otro servicio.
             </p>
 
             <h2>7. Sus derechos</h2>

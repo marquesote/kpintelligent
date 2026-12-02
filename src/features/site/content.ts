@@ -1,4 +1,4 @@
-export const MAIN_ACTION = 'Solicitar demo gratuita'
+export const MAIN_ACTION = 'Pedir una reunión de media hora'
 
 export interface SolutionLink {
   label: string
@@ -32,14 +32,14 @@ export const solutionGroups: SolutionGroup[] = [
     lead: 'Cuadros de mando por rol que se actualizan solos.',
     items: [
       {
-        label: 'Dashboards interactivos',
-        inline: 'dashboards interactivos',
+        label: 'Cuadros de mando interactivos',
+        inline: 'cuadros de mando interactivos',
         href: '/soluciones/dashboards-interactivos',
         line: 'Cuadros de mando por rol',
       },
       {
-        label: 'Reporting automatizado',
-        inline: 'reporting automatizado',
+        label: 'Informes automáticos',
+        inline: 'informes automáticos',
         href: '/soluciones/reporting-automatizado',
         line: 'Informes sin trabajo manual',
       },
@@ -47,7 +47,7 @@ export const solutionGroups: SolutionGroup[] = [
         label: 'Power BI, Tableau y Qlik',
         inline: 'Power BI, Tableau y Qlik',
         href: '/soluciones/power-bi-tableau-qlik',
-        line: 'La herramienta que ya usas',
+        line: 'La herramienta que ya usa',
       },
     ],
   },
@@ -89,7 +89,7 @@ export const solutionGroups: SolutionGroup[] = [
         label: 'IA generativa y chatbots',
         inline: 'IA generativa y chatbots',
         href: '/soluciones/ia-generativa-chatbots',
-        line: 'Asistentes sobre tus datos',
+        line: 'Asistentes sobre sus datos',
       },
       {
         label: 'Análisis predictivo',
@@ -101,13 +101,13 @@ export const solutionGroups: SolutionGroup[] = [
   },
   {
     title: 'Consultoría estratégica',
-    lead: 'La hoja de ruta y las reglas de tus datos.',
+    lead: 'La hoja de ruta y las reglas de sus datos.',
     items: [
       {
         label: 'Estrategia de datos',
         inline: 'estrategia de datos',
         href: '/soluciones/estrategia-datos',
-        line: 'Hoja de ruta data driven',
+        line: 'Hoja de ruta de sus datos',
       },
       {
         label: 'Data governance',
@@ -134,18 +134,18 @@ export const navWords = [
 /* the "IA y automatización" menu: its own entry in the nav, three columns */
 export const aiMenu: SolutionGroup[] = [
   {
-    title: 'Empieza aquí',
-    lead: 'Dónde rinde primero la IA en tu empresa.',
+    title: 'Empiece aquí',
+    lead: 'Dónde rinde primero la IA en su empresa.',
     items: [
       { label: 'Auditoría de IA', inline: 'auditoría de IA', href: '/soluciones/auditoria-ia', line: 'Dónde rinde primero' },
-      { label: 'Formación en IA', inline: 'formación en IA', href: '/soluciones/formacion-ia', line: 'Tu equipo, usándola a diario' },
+      { label: 'Formación en IA', inline: 'formación en IA', href: '/soluciones/formacion-ia', line: 'Su equipo, usándola a diario' },
     ],
   },
   {
-    title: 'Automatiza',
+    title: 'Automatice',
     lead: 'El trabajo que se repite, hecho solo.',
     items: [
-      { label: 'Agentes de IA', inline: 'agentes de IA', href: '/soluciones/agentes-ia', line: 'Trabajan sobre tu ERP y tu CRM' },
+      { label: 'Agentes de IA', inline: 'agentes de IA', href: '/soluciones/agentes-ia', line: 'Trabajan sobre su ERP y su CRM' },
       {
         label: 'Automatización de procesos',
         inline: 'automatización de procesos',
@@ -155,12 +155,12 @@ export const aiMenu: SolutionGroup[] = [
     ],
   },
   {
-    title: 'IA sobre tus datos',
+    title: 'IA sobre sus datos',
     lead: 'Preguntas, previsiones y modelos.',
     items: [
-      { label: 'IA generativa y chatbots', inline: 'IA generativa', href: '/soluciones/ia-generativa-chatbots', line: 'Pregunta a tus datos' },
+      { label: 'IA generativa y chatbots', inline: 'IA generativa', href: '/soluciones/ia-generativa-chatbots', line: 'Pregunte a sus datos' },
       { label: 'Análisis predictivo', inline: 'análisis predictivo', href: '/soluciones/analisis-predictivo', line: 'Ventas, stock y caja' },
-      { label: 'Machine learning', inline: 'machine learning', href: '/soluciones/machine-learning', line: 'Modelos a medida' },
+      { label: 'Machine learning', inline: 'machine learning', href: '/soluciones/machine-learning', line: 'Modelos para su caso' },
     ],
   },
 ]
@@ -199,14 +199,14 @@ export const aiServices: { n: string; title: string; line: string; href: string;
   {
     n: '01',
     title: 'Auditoría de IA',
-    line: 'Revisamos cómo trabaja tu empresa y te decimos qué automatizar primero y cuánto tiempo ahorra.',
+    line: 'Revisamos cómo trabaja su empresa y le decimos qué automatizar primero y cuánto tiempo ahorra.',
     href: '/soluciones/auditoria-ia',
     viz: 'radar',
   },
   {
     n: '02',
     title: 'Agentes de IA',
-    line: 'Consultan tu ERP y tu CRM, preparan informes y avisan cuando algo se sale de lo previsto.',
+    line: 'Consultan su ERP y su CRM, preparan informes y avisan cuando algo se sale de lo previsto.',
     href: '/soluciones/agentes-ia',
     viz: 'nodes',
   },
@@ -219,15 +219,15 @@ export const aiServices: { n: string; title: string; line: string; href: string;
   },
   {
     n: '04',
-    title: 'IA generativa sobre tus datos',
-    line: 'Pregunta en lenguaje natural y recibe la cifra, el gráfico y de dónde sale.',
+    title: 'IA generativa sobre sus datos',
+    line: 'Pregunte con sus palabras y reciba la cifra, el gráfico y de dónde sale.',
     href: '/soluciones/ia-generativa-chatbots',
     viz: 'chat',
   },
   {
     n: '05',
     title: 'Formación y soporte',
-    line: 'Formamos a tu equipo y vigilamos que cada automatización siga funcionando.',
+    line: 'Formamos a su equipo y vigilamos que cada automatización siga funcionando.',
     href: '/soluciones/formacion-ia',
     viz: 'bars',
   },
@@ -235,9 +235,9 @@ export const aiServices: { n: string; title: string; line: string; href: string;
 
 export const automationSteps = [
   { title: 'Mapeamos el proceso', line: 'Vemos cómo se hace hoy, paso a paso, y dónde se pierde el tiempo.' },
-  { title: 'Automatizamos paso a paso', line: 'Empezamos por la parte que más se repite y la conectamos a tus sistemas.' },
-  { title: 'Probamos con datos reales', line: 'Antes de soltarla, la automatización trabaja con tus casos de verdad.' },
-  { title: 'Medimos y mejoramos', line: 'Vigilamos cada ejecución y te avisamos si algo necesita una persona.' },
+  { title: 'Automatizamos paso a paso', line: 'Empezamos por la parte que más se repite y la conectamos a sus sistemas.' },
+  { title: 'Probamos con datos reales', line: 'Antes de soltarla, la automatización trabaja con sus casos de verdad.' },
+  { title: 'Medimos y mejoramos', line: 'Vigilamos cada ejecución y le avisamos si algo necesita una persona.' },
 ]
 
 const GLYPH_AI = 'M9 3h6M12 3v3M5 10a7 7 0 0 1 14 0v6a2 2 0 0 1-2 2H7a2 2 0 0 1-2-2zM9 13h.01M15 13h.01'
@@ -267,13 +267,13 @@ export const cases: { key: 'retail' | 'finanzas' | 'farma' | 'logistica'; name: 
   {
     key: 'retail',
     name: 'Cadena de retail',
-    line: 'Automatizamos el reporting de ventas de más de 50 tiendas.',
+    line: 'Automatizamos los informes de ventas de más de 50 tiendas.',
     value: 'De 3 días a 3 horas',
   },
   {
     key: 'finanzas',
     name: 'Entidad financiera',
-    line: 'Modelos predictivos de cross-selling sobre los clientes que ya tenía.',
+    line: 'Modelos predictivos de venta cruzada sobre los clientes que ya tenía.',
     value: '+6 % de ingresos',
   },
   {
@@ -293,23 +293,23 @@ export const cases: { key: 'retail' | 'finanzas' | 'farma' | 'logistica'; name: 
 export const steps = [
   {
     title: 'Diagnóstico',
-    line: 'Revisamos tus sistemas, la calidad de tus datos y tu madurez analítica.',
+    line: 'Revisamos sus sistemas, la calidad de sus datos y su madurez analítica.',
   },
   {
     title: 'Estrategia',
-    line: 'Diseñamos la solución técnica y funcional según tus objetivos de negocio.',
+    line: 'Diseñamos la solución técnica y funcional según sus objetivos de negocio.',
   },
   {
     title: 'Ingesta y limpieza',
-    line: 'Conectamos tus fuentes de datos y depuramos los errores para que la información sea fiable.',
+    line: 'Conectamos sus fuentes de datos y depuramos los errores para que la información sea fiable.',
   },
   {
     title: 'Visualización',
-    line: 'Construimos los dashboards, los modelos analíticos y los informes automáticos.',
+    line: 'Construimos los cuadros de mando, los modelos analíticos y los informes automáticos.',
   },
   {
     title: 'Capacitación',
-    line: 'Formamos a tu equipo para que use las herramientas a diario.',
+    line: 'Formamos a su equipo para que use las herramientas a diario.',
   },
   {
     title: 'Soporte continuo',

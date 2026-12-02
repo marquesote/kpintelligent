@@ -42,7 +42,7 @@ function MenuItem({
             <a className="menu-promo" href="/soluciones/auditoria-ia">
               <MiniViz kind="radar" />
               <span className="lv-live" /> Auditoría de IA
-              <span>Te decimos qué automatizar primero en tu empresa.</span>
+              <span>Le decimos qué automatizar primero en su empresa.</span>
             </a>
           ) : null}
         </div>

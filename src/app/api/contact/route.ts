@@ -51,7 +51,7 @@ Permiso aceptado el ${acceptedAt}: «${ADVISORY_CONSENT}»`
     try {
       await sendNotice({
           replyTo: email.trim(),
-          subject: `${isReport ? 'Petición de informe financiero' : 'Solicitud de demo'} de ${name.trim().replace(/\s+/g, ' ')}`,
+          subject: `${isReport ? 'Petición de informe financiero' : 'Solicitud de reunión'} de ${name.trim().replace(/\s+/g, ' ')}`,
           html: `
             <h2>Nuevo mensaje de contacto</h2>
             <p><strong>Nombre:</strong> ${escapeHtml(name.trim())}</p>

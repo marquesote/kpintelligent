@@ -18,7 +18,7 @@ import {
 } from '@/features/site/content'
 
 /* V4: the V2 page (paper ground, the logo's blue, Newsreader / Hanken Grotesk) with moving pictures in place of
-   the photographs: a holographic dashboard in the hero, live screens (a dashboard, the cases, an automation, an
+   the photographs: a sample of the product in the hero, live screens (a dashboard, the cases, an automation, an
    assistant) in the sections, and the new "IA y automatización" sections after the hero.
    moments: word-highlight (#empresa, the statement)
    Every section is one screen at 1440 (two on a phone where --hm says so). */
@@ -79,7 +79,7 @@ export default function HomePage() {
           <div className="wrap grid grid--top">
             <div className="span-6">
               <div className="section-head">
-                <h2 id="datos-h">Todos tus datos en un solo almacén</h2>
+                <h2 id="datos-h">Todos sus datos en un solo almacén</h2>
                 <p>
                   Conectamos ERPs como SAP, Navision u Odoo, CRMs como HubSpot o Salesforce y los archivos
                   planos, y lo dejamos todo en una sola vista.
@@ -151,7 +151,7 @@ export default function HomePage() {
         <section className="section" id="casos" style={twoPhoneScreens} aria-labelledby="casos-h">
           <div className="wrap">
             <div className="section-head">
-              <h2 id="casos-h">Casos de éxito en 4 sectores</h2>
+              <h2 id="casos-h">Proyectos en 4 sectores</h2>
               <p>
                 Proyectos en retail, banca, farmacéutica y logística, cada uno con su resultado. También
                 trabajamos con industria y con equipos de marketing y ventas.
@@ -205,10 +205,10 @@ export default function HomePage() {
           <div className="wrap grid grid--top">
             <div className="span-6">
               <div className="section-head">
-                <h2 id="demo-h">Solicita una demo con tus datos</h2>
+                <h2 id="demo-h">Media hora con sus datos delante</h2>
                 <p>
-                  Cuéntanos qué sistemas usas y qué quieres medir. Te escribimos para fijar la fecha de la
-                  demo.
+                  Cuéntenos qué sistemas usa y qué quiere medir. Le escribimos para fijar la fecha de la
+                  reunión. Es gratuita.
                 </p>
               </div>
               <form
@@ -218,8 +218,8 @@ export default function HomePage() {
                 encType="text/plain"
                 data-endpoint="/api/contact"
                 data-sending="Enviando"
-                data-sent="Tu solicitud de demo está enviada. Te escribimos para fijar la fecha."
-                data-failed="No se ha enviado. Lo que has escrito sigue aquí: inténtalo de nuevo o escríbenos a marques@kpintelligent.es."
+                data-sent="Su solicitud está enviada. Le escribimos para fijar la fecha de la reunión."
+                data-failed="No se ha enviado. Lo que ha escrito sigue aquí: inténtelo de nuevo o escríbanos a marques@kpintelligent.es."
                 noValidate
               >
                 <div className="field">
@@ -234,11 +234,11 @@ export default function HomePage() {
                     aria-describedby="f-name-err"
                   />
                   <p className="field__error" id="f-name-err" hidden>
-                    Escribe tu nombre.
+                    Escriba su nombre.
                   </p>
                 </div>
                 <div className="field">
-                  <label htmlFor="f-email">Email</label>
+                  <label htmlFor="f-email">Correo</label>
                   <input
                     id="f-email"
                     name="email"
@@ -249,11 +249,11 @@ export default function HomePage() {
                     aria-describedby="f-email-err"
                   />
                   <p className="field__error" id="f-email-err" hidden>
-                    Escribe un email con @, como nombre@empresa.com.
+                    Escriba un correo con @, como nombre@empresa.com.
                   </p>
                 </div>
                 <div className="field field--full">
-                  <label htmlFor="f-message">Tu empresa, tus datos y qué quieres medir</label>
+                  <label htmlFor="f-message">Su empresa, sus datos y qué quiere medir</label>
                   <textarea
                     id="f-message"
                     name="message"
@@ -263,7 +263,7 @@ export default function HomePage() {
                     aria-describedby="f-message-err"
                   />
                   <p className="field__error" id="f-message-err" hidden>
-                    Escribe al menos una frase sobre tu empresa y tus datos.
+                    Escriba al menos una frase sobre su empresa y sus datos.
                   </p>
                 </div>
                 <div className="btn-row">
@@ -273,14 +273,14 @@ export default function HomePage() {
                   </button>
                 </div>
                 <p className="form__note">
-                  Usamos tus datos solo para contestarte: <a href="/privacidad">política de privacidad</a>.
+                  Usamos sus datos solo para contestarle: <a href="/privacidad">política de privacidad</a>.
                 </p>
                 <p className="form__status" role="status" data-form-status="" />
               </form>
               <DemoPreview
                 items={[
-                  { title: 'Tus cuadros de mando, con tus datos', viz: 'wave' },
-                  { title: 'Un asistente que responde sobre tu empresa', viz: 'chat' },
+                  { title: 'Sus cuadros de mando, con sus datos', viz: 'wave' },
+                  { title: 'Un asistente que responde sobre su empresa', viz: 'chat' },
                   { title: 'Una automatización trabajando', viz: 'flow' },
                 ]}
               />

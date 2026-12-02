@@ -9,7 +9,7 @@ const hanken = Hanken_Grotesk({ subsets: ['latin'], weight: ['400', '500', '600'
 
 const TITLE = 'KPIntelligent: consultora de datos, BI e IA en Madrid'
 const DESCRIPTION =
-  'Reunimos los datos de tu ERP, tu CRM y tus hojas de cálculo en una única fuente de verdad y la convertimos en cuadros de mando, informes automáticos y modelos predictivos.'
+  'Reunimos los datos de su ERP, su CRM y sus hojas de cálculo en una única fuente de verdad y la convertimos en cuadros de mando, informes automáticos y modelos predictivos.'
 
 export const metadata: Metadata = {
   metadataBase: new URL('https://kpintelligent.es'),

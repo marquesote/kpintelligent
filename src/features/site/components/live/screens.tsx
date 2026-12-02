@@ -1,7 +1,7 @@
 import type { CSSProperties, ReactNode } from 'react'
 import { LiveNumber } from './live-number'
 
-/* The site's moving pictures: dark "screens" on the paper page, each a live piece of what we build (a dashboard,
+/* The site's moving pictures: white "screens" (fichas) on the page, each a live piece of what we build (a dashboard,
    a case's result, the method, an automation running, a report being read). CSS and SVG only, except the
    figures (LiveNumber). Reduced motion holds every one still (live.css). */
 
@@ -237,7 +237,7 @@ function LogisticsCase() {
 }
 
 const CASES = {
-  retail: { title: 'Retail · reporting', label: 'Cincuenta y dos tiendas que envían sus ventas solas: el informe pasa de 3 días a 3 horas.', body: RetailCase },
+  retail: { title: 'Retail · informes de ventas', label: 'Cincuenta y dos tiendas que envían sus ventas solas: el informe pasa de 3 días a 3 horas.', body: RetailCase },
   finanzas: { title: 'Banca · cross-selling', label: 'Un gráfico de clientes donde se iluminan los que tienen más probabilidad de contratar.', body: BankCase },
   farma: { title: 'Farmacéutica · demanda', label: 'La demanda real y su previsión, con la banda de confianza y el stock de cada semana.', body: PharmaCase },
   logistica: { title: 'Logística · rutas', label: 'Un mapa donde se dibuja la ruta de reparto calculada y el camión la recorre.', body: LogisticsCase },

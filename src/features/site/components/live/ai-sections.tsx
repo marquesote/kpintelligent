@@ -15,8 +15,8 @@ export function AiServicesSection() {
       <div className="wrap">
         <div className="section-head">
           <p className="t-label">IA y automatización</p>
-          <h2 id="ia-h">Haz crecer tu empresa con IA</h2>
-          <p>Cinco servicios para que la IA haga el trabajo que se repite, sobre tus propios datos.</p>
+          <h2 id="ia-h">La IA hace el trabajo que se repite</h2>
+          <p>Cinco servicios de IA y automatización, sobre los datos de su empresa.</p>
         </div>
         <ul className="lv-ai__cards">
           {aiServices.map((service) => (
@@ -45,7 +45,7 @@ export function AutomationSection() {
         <div className="span-5">
           <div className="section-head">
             <h2 id="automatizacion-h">Cómo un proceso manual pasa a ser automático</h2>
-            <p>Empezamos por un solo proceso y lo ponemos a trabajar con tus datos antes de pasar al siguiente.</p>
+            <p>Empezamos por un solo proceso y lo ponemos a trabajar con sus datos antes de pasar al siguiente.</p>
           </div>
           <ol className="rows lv-steps">
             {automationSteps.map((step, i) => (

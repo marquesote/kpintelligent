@@ -194,7 +194,7 @@ export function ResultTiles({ title, items }: { title: string; items: { metric: 
 export function DemoPreview({ items }: { items: { title: string; viz: DeepViz }[] }) {
   return (
     <div className="lv-preview">
-      <p className="t-label">Lo que verás en la demo</p>
+      <p className="t-label">Lo que verá en la reunión</p>
       <ul>
         {items.map((item) => (
           <li key={item.title}>
