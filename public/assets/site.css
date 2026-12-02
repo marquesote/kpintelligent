@@ -128,3 +128,8 @@ main > .section.legal { height: auto; min-height: 0; }
 
 /* the footer's logo keeps its clear space (a quarter of its side and more) from the band above it */
 .footer .closing__links { margin-top: var(--s-7); }
+
+/* the narrowest phones (320px): the main button's label, «Pedir una reunión de media hora», fits its column */
+@media (max-width: 359px) {
+  .btn { max-width: 100%; padding-inline: var(--s-3); font-size: 15px; }
+}
