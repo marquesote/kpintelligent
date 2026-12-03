@@ -133,3 +133,16 @@ main > .section.legal { height: auto; min-height: 0; }
 @media (max-width: 359px) {
   .btn { max-width: 100%; padding-inline: var(--s-3); font-size: 15px; }
 }
+
+/* tablets held sideways and small laptops (1024–1199px): the header's button, «Pedir una reunión de media hora»,
+   leaves room for the last link of the menu */
+@media (min-width: 1024px) and (max-width: 1199px) {
+  .nav__bar { gap: var(--s-4); }
+  .nav__actions .btn { padding-inline: var(--s-3); font-size: 14px; }
+}
+/* the home hero grows with its words when the screen is short (a tablet held sideways), so nothing lands on the
+   strip of tools under it */
+@media (min-width: 1024px) {
+  main > .hero.lv-hero { height: auto; min-height: 100vh; min-height: 100svh; display: grid; grid-template-columns: minmax(0, 1fr); grid-template-rows: 1fr; }
+  main > .hero.lv-hero > .wrap { height: auto; }
+}
